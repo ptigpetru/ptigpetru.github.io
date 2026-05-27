@@ -1,0 +1,21 @@
+﻿/* Geral */
+body { background: black; color: white; font-family: Arial, sans-serif; margin: 0; padding: 16px; }
+h1, h2 { color: orange; }
+a { color: orange; }
+
+/* Cabeçalho */
+#cabecalho { border: 2px solid orange; padding: 16px; margin: 10px; text-align: center; }
+#cabecalho img { max-width: 100%; border-radius: 6px; margin-top: 10px; }
+
+/* Colunas lado a lado */
+#conteudo { display: flex; }
+.coluna { flex: 1; border: 2px solid orange; padding: 14px; margin: 10px; }
+.coluna img { max-width: 100%; border-radius: 4px; margin-top: 8px; }
+
+/* Rodapé */
+#rodape { border: 2px solid orange; padding: 14px; margin: 10px; }
+
+/* Telemóvel: 1 coluna */
+@media (max-width: 600px) {
+  #conteudo { display: block; }
+}
